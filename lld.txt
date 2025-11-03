@@ -1,0 +1,13 @@
+class:
+    1. User
+    2. Expense
+    3. SplitCategory
+    4. UserBalance
+    5. Passbook
+
+in SplitCategory
+
+    1. EqualSplitCategory
+    2. ExactSplitCategory
+    3. PercentageSplitCategory
+
